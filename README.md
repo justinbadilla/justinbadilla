@@ -12,7 +12,7 @@
 | **DevOps & Deployment** | Git · Render · Vercel |
 
 ## Connect With Me
-[LinkedIn](https://www.linkedin.com/in/justin-badilla-ab2504427/) · [Portfolio](https://justinbadilla.xyz)
+[LinkedIn](https://www.linkedin.com/in/justin-badilla/) · [Portfolio](https://justinbadilla.xyz)
 
 
 ⬇ Check out more of my projects below! ⬇
