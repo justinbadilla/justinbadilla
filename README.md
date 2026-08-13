@@ -1,19 +1,18 @@
-<img width="800" height="450" alt="welcome" src="https://github.com/user-attachments/assets/805124a3-2665-42e6-9361-b7b0db2e3bf3" />
+<img width="800" height="450" style="object-fit: cover; object-position: center;" alt="welcome" src="https://github.com/user-attachments/assets/805124a3-2665-42e6-9361-b7b0db2e3bf3" />
 
-## Hi there 👋
+## Skills
 
-<!--
-**justinbadilla/justinbadilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| 🧩 Category | 🛠️ Technologies |
+|:---|:---|
+| **Languages** | Java · C++ · C · TypeScript · JavaScript |
+| **Frontend** | React · Vite · HTML · CSS |
+| **Backend** | Spring Boot · REST API |
+| **Game Development** | LibGDX |
+| **Databases** | PostgreSQL · Neon |
+| **DevOps & Deployment** | Git · Render · Vercel |
 
-Here are some ideas to get you started:
+## Connect With Me
+[LinkedIn](https://www.linkedin.com/in/justin-badilla-ab2504427/) · [Portfolio](https://justinbadilla.xyz)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
 ⬇ Check out more of my projects below! ⬇
