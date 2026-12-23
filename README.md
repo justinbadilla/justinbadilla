@@ -4,12 +4,14 @@
 
 | 🧩 Category | 🛠️ Technologies |
 |:---|:---|
-| **Languages** | Java · C++ · C · TypeScript · JavaScript |
-| **Frontend** | React · Vite · HTML · CSS |
-| **Backend** | Spring Boot · REST API |
+| **Languages** | TypeScript · JavaScript · Python · Java · SQL · C++ · C |
+| **Frontend** | React · Next.js · Vite · HTML · CSS |
+| **Backend** | Django REST Framework · Spring Boot · Convex · REST APIs · JWT Auth |
+| **Databases** | PostgreSQL · Redis · Neon |
+| **Payments & Testing** | Stripe · Vitest |
+| **AI** | Gemini API · Claude Code |
 | **Game Development** | LibGDX |
-| **Databases** | PostgreSQL · Neon |
-| **DevOps & Deployment** | Git · Render · Vercel |
+| **DevOps & Deployment** | Git · GitHub · Docker · Vercel · Render |
 
 ## Connect With Me
 [LinkedIn](https://www.linkedin.com/in/justin-badilla/) · [Portfolio](https://justinbadilla.xyz)
